@@ -248,6 +248,8 @@
 .pt-rappel { margin-top: 18px; text-align: left; }
 .pt-rappel summary { min-height: 44px; display: flex; align-items: center; justify-content: center; font-weight: 600; cursor: pointer; }
 .pt-rappel[open] summary { margin-bottom: 12px; }
+.pt-suite { margin-top: 22px; padding-top: 22px; border-top: 1px solid var(--trait); }
+.pt-masque { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
 .pt-radar {
   position: relative;
